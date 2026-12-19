@@ -27,7 +27,7 @@ header-includes:
 
 # AI/ML & Systems Projects
 
-## 1. `ann-foundation` — Autograd Engine & MLP from Scratch
+## 1. ann-foundation — Autograd Engine & MLP from Scratch
 
 - **Overview:** A pure-Python automatic differentiation (autograd) engine and Multi-Layer Perceptron (MLP) built without relying on high-level ML frameworks.
 - **Tech Stack:** Python, reverse-mode automatic differentiation, computational graph primitives, custom optimization loops.
@@ -38,7 +38,7 @@ header-includes:
   - **Faster root-cause debugging:** Engineers who understand backpropagation at the graph level spend less time guessing hyperparameter fixes and more time resolving actual model bottlenecks, saving GPU compute spend.
   - **Lower framework lock-in:** Easier migration and custom layer/loss implementation when off-the-shelf PyTorch/TensorFlow modules fall short.
 
-## 2. `cnn-foundation` — NumPy-Backed Autograd Engine & CNN
+## 2. cnn-foundation — NumPy-Backed Autograd Engine & CNN
 
 - **Overview:** A convolutional neural network framework implemented from scratch in pure Python and NumPy, including `im2col`-based convolutions, max pooling, and custom optimizers.
 - **Tech Stack:** Python, NumPy, vectorized tensor operations (`im2col`), custom autodiff engine.
@@ -49,7 +49,7 @@ header-includes:
   - **Reduced inference & memory costs:** Deep intuition for memory-to-compute trade-offs translates directly into leaner vision models and smaller cloud GPU instances.
   - **Higher code quality in ML pipelines:** Eliminates naive Python loops in favor of vectorized, production-grade numerical code.
 
-## 3. `NCF-Recommender-System` — Neural Collaborative Filtering
+## 3. NCF-Recommender-System — Neural Collaborative Filtering
 
 - **Overview:** A Neural Collaborative Filtering (NCF) recommender system built from scratch in NumPy and benchmarked directly against a PyTorch implementation.
 - **Tech Stack:** Python, NumPy, PyTorch, ranking/recommendation evaluation workflows.
@@ -62,7 +62,7 @@ header-includes:
 
 # Production Engineering & Full-Stack Projects
 
-## 4. `phishguard` — Phishing URL Detection API
+## 4. phishguard — Phishing URL Detection API
 
 - **Overview:** A production-ready machine learning microservice that detects phishing URLs in real time using 28 engineered URL features, backed by automated testing and cloud-native deployment.
 - **Tech Stack:** Python, Flask, Scikit-learn (Random Forest), feature engineering (28 URL features), Pytest (**98%+ test coverage**), Docker, Kubernetes, GitHub Actions (CI/CD).
@@ -72,7 +72,7 @@ header-includes:
   - **Risk & fraud reduction:** Automated phishing screening prevents costly credential leaks, financial fraud, and incident-response downtime.
   - **Low operational risk:** 98%+ test coverage plus containerized CI/CD (Docker, Kubernetes, GitHub Actions) means faster, safer releases with fewer production regressions.
 
-## 5. `rankscript` — Full-Stack Learning Management System (LMS)
+## 5. rankscript — Full-Stack Learning Management System (LMS)
 
 - **Overview:** A full-stack LMS supporting role-based access control, quizzes, assignments, and competitive leaderboards.
 - **Tech Stack:** FastAPI, Next.js, PostgreSQL, Redis, Docker, RBAC authentication.
@@ -82,7 +82,7 @@ header-includes:
   - **End-to-end delivery speed:** One engineer capable of shipping database schema, cached backend APIs, and a modern React/Next.js frontend minimizes handoff delays between teams.
   - **Scalability & cost efficiency:** Redis caching reduces PostgreSQL read load under concurrent quiz/leaderboard spikes, lowering infrastructure bills as user count grows.
 
-## 6. `taskflow` — Full-Stack Kanban & Task Management Platform
+## 6. taskflow — Full-Stack Kanban & Task Management Platform
 
 - **Overview:** A MERN-stack collaborative task management platform featuring Kanban boards, JWT authentication, and role-based permissions.
 - **Tech Stack:** MongoDB, Express.js, React, Node.js (MERN), JWT authentication, RBAC, Docker, CI pipelines.

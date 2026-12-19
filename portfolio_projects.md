@@ -1,6 +1,8 @@
 ---
 documentclass: article
 papersize: letter
+pdf-engine: xelatex
+mainfont: "Helvetica Neue"
 geometry:
   - top=0.32in
   - bottom=0.32in
